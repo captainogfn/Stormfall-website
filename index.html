@@ -1,0 +1,457 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stormfall is an independent, OG-era-inspired battle royale game in development.">
+  <title>Stormfall — OG-Inspired Battle Royale</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header id="siteHeader">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="Stormfall home">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" stroke="#7c5cff" stroke-width="2.5"/>
+        <path d="M22 6 L12 22 h7 l-3 12 12-17 h-7 z" fill="#ffd23f"/>
+      </svg>
+      <b>STORM<span>FALL</span></b>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#platforms">Platforms</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="#signup" style="padding:.6rem 1.2rem;font-size:.85rem">
+        Project Updates
+      </a>
+      <button class="burger" id="burger" aria-expanded="false"
+        aria-controls="mobileMenu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="#platforms">Platforms</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#faq">FAQ</a>
+    <a href="#signup">Project Updates ⚡</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+    <div class="rain"></div>
+    <div class="flash" id="flash"></div>
+
+    <div class="hero-content">
+      <span class="badge">
+        <span class="dot"></span>
+        In Development · Early Prototype
+      </span>
+
+      <h1>Project <span class="bolt-word">Stormfall</span></h1>
+
+      <p class="tagline">
+        An independent, OG-era-inspired battle royale.
+        Built from the ground up with classic gameplay,
+        original locations, and a focus on bringing back
+        the feeling of old-school battle royale.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#roadmap">Explore Development</a>
+        <a class="btn btn-ghost" href="#platforms">Target Platforms</a>
+      </div>
+
+      <div class="platform-chips">
+        <span class="chip">🎮 PS4 First</span>
+        <span class="chip">💻 PC</span>
+        <span class="chip">📱 iPhone</span>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#platforms" aria-label="Scroll to platforms">
+      <svg width="26" height="26" viewBox="0 0 24 24"
+        fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M6 9l6 6 6-6"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span><em>⚡</em>Stormfall is in development</span>
+      <span><em>⚡</em>Movement prototype is playable</span>
+      <span><em>⚡</em>PS4 is the first console target</span>
+      <span><em>⚡</em>Building the island and its locations</span>
+      <span><em>⚡</em>Stormfall is in development</span>
+      <span><em>⚡</em>Movement prototype is playable</span>
+      <span><em>⚡</em>PS4 is the first console target</span>
+      <span><em>⚡</em>Building the island and its locations</span>
+    </div>
+  </div>
+
+  <!-- PLATFORMS -->
+  <section class="section wrap" id="platforms">
+    <div class="section-head reveal">
+      <span class="kicker">The platforms we are aiming for</span>
+      <h2>Target Platforms</h2>
+      <p class="lead">
+        Stormfall is being developed with PC as the current
+        development environment. PS4 is the first console
+        target, with other platforms being considered for the future.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <article class="card reveal">
+        <div class="icon">🎮</div>
+        <h3>PlayStation 4</h3>
+        <p>
+          Our first console target. The goal is to bring
+          Stormfall to PS4 with controller-focused gameplay
+          and an experience designed around console players.
+        </p>
+        <span class="pill planned">Future Target</span>
+        <div class="tags">
+          <i>Controller support</i>
+          <i>PS4 first</i>
+        </div>
+      </article>
+
+      <article class="card reveal d1">
+        <div class="icon">💻</div>
+        <h3>PC</h3>
+        <p>
+          The current development environment.
+          The prototype is being built and tested here
+          before future platform work.
+        </p>
+        <span class="pill proto">Prototype</span>
+        <div class="tags">
+          <i>Keyboard and mouse</i>
+          <i>Development</i>
+        </div>
+      </article>
+
+      <article class="card reveal d2">
+        <div class="icon">📱</div>
+        <h3>iPhone</h3>
+        <p>
+          A possible future platform. Touch controls,
+          performance, and mobile compatibility would
+          need to be developed and tested.
+        </p>
+        <span class="pill planned">Future Possibility</span>
+        <div class="tags">
+          <i>Touch controls</i>
+          <i>Mobile optimization</i>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="section wrap" id="roadmap">
+    <div class="section-head reveal">
+      <span class="kicker">Building Stormfall step by step</span>
+      <h2>Development Roadmap</h2>
+      <p class="lead">
+        Stormfall is being built in stages.
+        Features will be tested and improved as development continues.
+        No release date is being promised yet.
+      </p>
+    </div>
+
+    <ol class="timeline">
+
+      <li class="phase done reveal">
+        <div class="phase-card">
+          <header>
+            <h3>Phase 1 — Concept and Game Design</h3>
+            <span class="pill proto">Established</span>
+          </header>
+          <p>
+            Establishing the game's identity, OG-inspired direction,
+            gameplay goals, and original world.
+          </p>
+        </div>
+      </li>
+
+      <li class="phase active reveal">
+        <div class="phase-card">
+          <header>
+            <h3>Phase 2 — Core Movement Prototype</h3>
+            <span class="pill design">In Progress</span>
+          </header>
+          <p>
+            Developing and testing player movement, running,
+            jumping, camera controls, and the foundations
+            of the playable environment.
+          </p>
+        </div>
+      </li>
+
+      <li class="phase reveal">
+        <div class="phase-card">
+          <header>
+            <h3>Phase 3 — Combat and Weapons</h3>
+            <span class="pill planned">Upcoming</span>
+          </header>
+          <p>
+            Developing shooting, weapon behavior, damage,
+            hit feedback, and the game's weapon systems.
+          </p>
+        </div>
+      </li>
+
+      <li class="phase reveal">
+        <div class="phase-card">
+          <header>
+            <h3>Phase 4 — Island and Storm System</h3>
+            <span class="pill planned">Upcoming</span>
+          </header>
+          <p>
+            Expanding the island, improving named locations,
+            developing the storm mechanic, and building
+            the battle royale environment.
+          </p>
+        </div>
+      </li>
+
+      <li class="phase reveal">
+        <div class="phase-card">
+          <header>
+            <h3>Phase 5 — Multiplayer</h3>
+            <span class="pill planned">Future Development</span>
+          </header>
+          <p>
+            Exploring online multiplayer, servers,
+            matchmaking, and the possibility of cross-platform play.
+          </p>
+        </div>
+      </li>
+
+      <li class="phase reveal">
+        <div class="phase-card">
+          <header>
+            <h3>Phase 6 — Testing and Platform Development</h3>
+            <span class="pill planned">Future Development</span>
+          </header>
+          <p>
+            Improving performance, fixing bugs, polishing gameplay,
+            and investigating platform-specific builds,
+            starting with the PS4 target.
+          </p>
+        </div>
+      </li>
+
+    </ol>
+  </section>
+
+  <!-- PROJECT UPDATES -->
+  <section class="section wrap" id="signup">
+    <div class="signup-panel reveal">
+      <div>
+        <span class="kicker">Follow the development</span>
+        <h2>Stay Tuned for Stormfall</h2>
+        <p class="lead">
+          Follow the project's progress as the prototype grows.
+          Development updates, gameplay previews, and community
+          information will be shared as they become available.
+        </p>
+      </div>
+
+      <div>
+        <span class="member-count">
+          ⚡ Community updates coming soon
+        </span>
+        <p>
+          The official waitlist is not open yet.
+          Check back for future announcements and playtest information.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section wrap" id="faq">
+    <div class="section-head reveal" style="text-align:center">
+      <span class="kicker">Questions</span>
+      <h2>Storm FAQ</h2>
+    </div>
+
+    <div class="faq-list">
+
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">
+          Is Stormfall affiliated with Fortnite or Epic Games?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M6 9l6 6 6-6"/>
+          </svg>
+        </button>
+        <div class="faq-a">
+          <div>
+            <p>
+              No. Stormfall is an independent project inspired
+              by classic battle royale gameplay. It is not
+              affiliated with or endorsed by Epic Games.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">
+          When will Stormfall release?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M6 9l6 6 6-6"/>
+          </svg>
+        </button>
+        <div class="faq-a">
+          <div>
+            <p>
+              There is no confirmed release date yet.
+              The priority is building a working prototype
+              and making sure the gameplay feels right.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">
+          Which platform comes first?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M6 9l6 6 6-6"/>
+          </svg>
+        </button>
+        <div class="faq-a">
+          <div>
+            <p>
+              PC is being used for current development and testing.
+              PS4 is the first console target.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">
+          Will Stormfall have multiplayer?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M6 9l6 6 6-6"/>
+          </svg>
+        </button>
+        <div class="faq-a">
+          <div>
+            <p>
+              Multiplayer is a future development goal.
+              It has not been implemented yet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">
+          Can I help with development?
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="3">
+            <path d="M6 9l6 6 6-6"/>
+          </svg>
+        </button>
+        <div class="faq-a">
+          <div>
+            <p>
+              We plan to share more information about
+              development opportunities and community
+              involvement as the project grows.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="section wrap community">
+    <div class="reveal">
+      <span class="kicker">The future of Stormfall</span>
+      <h2>Join the Storm Chasers</h2>
+      <p class="lead">
+        Stormfall is being built one step at a time.
+        Follow the journey and watch the project grow
+        from an early prototype into something bigger.
+      </p>
+
+      <div class="community-actions">
+        <button class="btn btn-violet" id="discordBtn" type="button">
+          Discord — Coming Soon
+        </button>
+        <a class="btn btn-ghost" href="#signup">
+          Project Updates
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <a class="logo" href="#top" aria-label="Back to top">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" stroke="#7c5cff" stroke-width="2.5"/>
+        <path d="M22 6 L12 22 h7 l-3 12 12-17 h-7 z" fill="#ffd23f"/>
+      </svg>
+      <b>STORM<span>FALL</span></b>
+    </a>
+
+    <ul class="footer-links">
+      <li><a href="#platforms">Platforms</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#signup">Updates</a></li>
+    </ul>
+  </div>
+
+  <p class="disclaimer wrap">
+    Stormfall is an independent project and is not affiliated
+    with, sponsored by, or endorsed by Epic Games.
+    All Stormfall branding and original assets belong to the project.
+    © 2026 Stormfall.
+  </p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
